@@ -1,5 +1,7 @@
 # Задание 3. Модуль разбора записи партии: реконструкция, взятия, подсчёт очков
 
+Код и материалы: https://github.com/mospoliteh2627-alt/psrs-2026-computational-technologies/tree/main/go
+
 ## Разбор SGF и восстановление позиции
 
 `analyze_games.py` читает основную линию SGF (свойства FF, GM, SZ, AB, AW, B, W, PL).
