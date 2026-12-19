@@ -1,0 +1,338 @@
+{
+  "image": "tests/images/schem1.png",
+  "size": [
+    478,
+    253
+  ],
+  "threshold": 160,
+  "bodies_found": 5,
+  "dots": [
+    {
+      "cx": 62.6,
+      "cy": 118.0,
+      "radius": 6
+    },
+    {
+      "cx": 157.5,
+      "cy": 129.0,
+      "radius": 6
+    },
+    {
+      "cx": 61.5,
+      "cy": 153.0,
+      "radius": 6
+    }
+  ],
+  "bubbles": [
+    {
+      "cx": 280.0,
+      "cy": 69.5,
+      "radius": 6.0,
+      "hole_w": 3,
+      "hole_h": 4,
+      "sigma": 1
+    },
+    {
+      "cx": 422.0,
+      "cy": 80.5,
+      "radius": 6.0,
+      "hole_w": 3,
+      "hole_h": 4,
+      "sigma": 1
+    },
+    {
+      "cx": 110.0,
+      "cy": 129.5,
+      "radius": 6.0,
+      "hole_w": 3,
+      "hole_h": 4,
+      "sigma": 1
+    },
+    {
+      "cx": 205.0,
+      "cy": 140.5,
+      "radius": 6.0,
+      "hole_w": 3,
+      "hole_h": 4,
+      "sigma": 1
+    },
+    {
+      "cx": 256.0,
+      "cy": 213.5,
+      "radius": 6.0,
+      "hole_w": 3,
+      "hole_h": 4,
+      "sigma": 1
+    }
+  ],
+  "gates": [
+    {
+      "id": "G1",
+      "glyph": "&",
+      "op": "AND",
+      "inverted": true,
+      "inputs": [
+        1,
+        6
+      ],
+      "output": 2,
+      "output_name": "n1",
+      "bbox": [
+        73,
+        104,
+        110,
+        166
+      ],
+      "glyph_bbox": [
+        85,
+        115,
+        11,
+        11
+      ],
+      "glyph_scores": {
+        "&": 0.6566,
+        "1": 0.4277
+      },
+      "glyph_margin": 0.2289,
+      "bubble": {
+        "cx": 110.0,
+        "cy": 129.5,
+        "radius": 6.0,
+        "hole_w": 3,
+        "hole_h": 4,
+        "sigma": 1
+      },
+      "input_nets_named": [
+        "a",
+        "b"
+      ],
+      "equation": "n1 = ¬(a ∧ b)"
+    },
+    {
+      "id": "G2",
+      "glyph": "&",
+      "op": "AND",
+      "inverted": true,
+      "inputs": [
+        1,
+        2
+      ],
+      "output": 3,
+      "output_name": "n2",
+      "bbox": [
+        241,
+        32,
+        279,
+        94
+      ],
+      "glyph_bbox": [
+        253,
+        43,
+        11,
+        11
+      ],
+      "glyph_scores": {
+        "&": 0.6566,
+        "1": 0.4277
+      },
+      "glyph_margin": 0.2289,
+      "bubble": {
+        "cx": 280.0,
+        "cy": 69.5,
+        "radius": 6.0,
+        "hole_w": 3,
+        "hole_h": 4,
+        "sigma": 1
+      },
+      "input_nets_named": [
+        "a",
+        "n1"
+      ],
+      "equation": "n2 = ¬(a ∧ n1)"
+    },
+    {
+      "id": "G3",
+      "glyph": "&",
+      "op": "AND",
+      "inverted": true,
+      "inputs": [
+        2,
+        6
+      ],
+      "output": 4,
+      "output_name": "n3",
+      "bbox": [
+        169,
+        116,
+        207,
+        178
+      ],
+      "glyph_bbox": [
+        181,
+        127,
+        11,
+        11
+      ],
+      "glyph_scores": {
+        "&": 0.6566,
+        "1": 0.4277
+      },
+      "glyph_margin": 0.2289,
+      "bubble": {
+        "cx": 205.0,
+        "cy": 140.5,
+        "radius": 6.0,
+        "hole_w": 3,
+        "hole_h": 4,
+        "sigma": 1
+      },
+      "input_nets_named": [
+        "n1",
+        "b"
+      ],
+      "equation": "n3 = ¬(n1 ∧ b)"
+    },
+    {
+      "id": "G4",
+      "glyph": "&",
+      "op": "AND",
+      "inverted": true,
+      "inputs": [
+        2
+      ],
+      "output": 7,
+      "output_name": "P",
+      "bbox": [
+        217,
+        177,
+        255,
+        238
+      ],
+      "glyph_bbox": [
+        229,
+        187,
+        11,
+        11
+      ],
+      "glyph_scores": {
+        "&": 0.6566,
+        "1": 0.4277
+      },
+      "glyph_margin": 0.2289,
+      "bubble": {
+        "cx": 256.0,
+        "cy": 213.5,
+        "radius": 6.0,
+        "hole_w": 3,
+        "hole_h": 4,
+        "sigma": 1
+      },
+      "input_nets_named": [
+        "n1"
+      ],
+      "equation": "P = ¬n1"
+    },
+    {
+      "id": "G5",
+      "glyph": "&",
+      "op": "AND",
+      "inverted": true,
+      "inputs": [
+        3,
+        4
+      ],
+      "output": 5,
+      "output_name": "S",
+      "bbox": [
+        386,
+        56,
+        423,
+        118
+      ],
+      "glyph_bbox": [
+        398,
+        67,
+        11,
+        11
+      ],
+      "glyph_scores": {
+        "&": 0.6566,
+        "1": 0.4277
+      },
+      "glyph_margin": 0.2289,
+      "bubble": {
+        "cx": 422.0,
+        "cy": 80.5,
+        "radius": 6.0,
+        "hole_w": 3,
+        "hole_h": 4,
+        "sigma": 1
+      },
+      "input_nets_named": [
+        "n2",
+        "n3"
+      ],
+      "equation": "S = ¬(n2 ∧ n3)"
+    }
+  ],
+  "inputs": [
+    "a",
+    "b"
+  ],
+  "outputs": [
+    "S",
+    "P"
+  ],
+  "expressions": {
+    "S": "¬(¬(a ∧ ¬(a ∧ b)) ∧ ¬(¬(a ∧ b) ∧ b))",
+    "P": "¬¬(a ∧ b)"
+  },
+  "sop": {
+    "S": {
+      "expr": "¬a ∧ b ∨ a ∧ ¬b",
+      "cubes": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      ],
+      "verified": true
+    },
+    "P": {
+      "expr": "a ∧ b",
+      "cubes": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "verified": true
+    }
+  },
+  "named": {
+    "S": "a ⊕ b (XOR)",
+    "P": "a ∧ b (AND)"
+  }
+}
